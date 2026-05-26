@@ -1,28 +1,46 @@
-// It will consists of the locators and methods related to login page ONLY
+import { Locator, Page } from "@playwright/test";
 
-// username - locator
-// password - locator
-// loginBtn - locator
+export class LoginPage{
 
-/*
+    // Properties - locators
 
-class LoginPage{
-
-    username:Locator
+    page: Page 
+    username: Locator
     password: Locator
     loginBtn: Locator
+    errorMessage: Locator
+    homePageidentifier: Locator
 
-    constructor(page) {
-        this.username = page.locator("username")
-        
+    // constructor()
+
+    constructor(page:Page){
+        this.page = page
+        this.username = this.page.getByPlaceholder("email@example.com")
+        this.password = this.page.getByPlaceholder("enter your passsword")
+        this.loginBtn = this.page.locator("input#login")
+        this.errorMessage = this.page.locator("#toast-container")
+        this.homePageidentifier = this.page.locator(".fa-sign-out")
     }
 
-    loginIntoApplication(){
-        this.username.fill()
-        passwordlocator.fill()
-        loginBtnLocator.click()
+
+    // Methods
+
+    async launchURL(url:string){
+        await this.page.goto(url)
     }
+
+
+    async loginIntoApplication(username:string, password: string){
+        await this.username.fill(username)
+        await this.password.fill(password)
+        await this.loginBtn.click()
+    }
+
+    async invalidLogin(username:string, incorrectPassword:string){
+        await this.username.fill(username)
+        await this.password.fill(incorrectPassword)
+        await this.loginBtn.click()
+    }
+
 
 }
-
-*/

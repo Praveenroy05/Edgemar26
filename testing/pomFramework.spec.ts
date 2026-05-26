@@ -5,7 +5,7 @@
 // Page object model is a design patter used in software testing to represent a web page as an object. It is a way to organise and manage the interaction with a web page by creating the properties(variable - locator), and methods(Action - launchURL(), LoginIntoApplication(),...) of that particular page.
 
 
-// This approach helps us in reducing the code duplication, improve test maintanability and enhancing the redability by encapsulating the page specifi login within a dedicated class or module.
+// This approach helps us in reducing the code duplication, improve test maintanability and enhancing the redability by encapsulating the page specific login within a dedicated class or module.
 
 // LoginPage.ts - Locators and methods related to login page ONLY
 
