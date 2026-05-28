@@ -17,6 +17,7 @@
   "homepage": "https://github.com/Praveenroy05/Edgemar26#readme",
   "devDependencies": {
     "@playwright/test": "^1.59.1",
-    "@types/node": "^25.5.2"
+    "@types/node": "^25.5.2",
+    "xlsx": "^0.18.5"
   }
 }
