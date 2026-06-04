@@ -18,13 +18,19 @@ test.beforeEach(async ({page})=>{
     await expect(lp.homePageidentifier).toBeVisible()
 })
 
-test("Add the product to the cart", async ()=>{
-    await dp.searchProduct(productName, 1)
-    await expect(dp.addToCatSuccMsg).toHaveText("Product Added To Cart")
-})
+test.describe("Dashboard Page Test", async ()=>{
+    test("Add the product to the cart", {tag:'@smoke'},async ()=>{
+        await test.step("Search for the product", async ()=>{
+            await dp.searchProduct(productName, 1)
+        }) 
+        await test.step("Validate the success message is displayed", async ()=>{ 
+            await expect(dp.addToCatSuccMsg).toHaveText("Product Added To Cart")
+        })
+    })
 
-test("Validate the product details on the view page", async ()=>{
-   await dp.searchProduct(productName, 0)
-   await expect(dp.viewPageProductName).toHaveText(productName)
+    test("@regression Validate the product details on the view page", async ()=>{
+    await dp.searchProduct(productName, 0)
+    await expect(dp.viewPageProductName).toHaveText(productName)
+    })
 })
 
