@@ -11,7 +11,10 @@
 // 1. Clone the repository - We can clone the repository in our local system using the command "git clone <repository_url>"
 // 2. npm install - We need to run "npm install" command to install the dependencies in our local system
 // 3. git checkout -b branchName - Create a new branch and switch to that branch
-
-
+// 4. Write test cases in your system and save all the files
+// 5. git status - Validate all the files that you have changed
+// 6. git add . - Add all the files to your local git area
+// 7. git commit -m "commit message" - Commit the changes to your local git area
+    // 7.1 - 
 
 
