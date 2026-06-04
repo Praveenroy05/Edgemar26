@@ -15,6 +15,14 @@
 // 5. git status - Validate all the files that you have changed
 // 6. git add . - Add all the files to your local git area
 // 7. git commit -m "commit message" - Commit the changes to your local git area
-    // 7.1 - 
+    // 7.1 - git checkout master - Switch to the master branch
+    // 7.2 - git branch - To validate of the you are on the correct branch
+    // 7.3 - git pull - Pull all the latest changes from remote master branch to local master branch
+    // 7.4 - git checkout branchName - Switch back to your feature branch
+    // 7.5 - git merge master/ git rebase master - Merge the master branch to your feature branch to get all the latest changes from master branch
+// 8. git push -u origin loginPage - Push the changes to remote repository
+// 9 . Go to Github/Bitbucket/Gitlab and create a Pull Request (PR) to merge your change to the master branch
+
+// #3 - #9
 
 
