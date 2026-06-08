@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "fullTest" : "npx playwright test",
+    "smokeTest": "npx playwright test -g @smoke",
+    "regressionTest": "npx playwright test -g @regression"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Praveenroy05/Edgemar26.git"
